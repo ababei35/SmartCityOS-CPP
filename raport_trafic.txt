@@ -171,3 +171,28 @@ Semafor Est-Vest -> VERDE
 Semafor Nord-Sud -> ROSU
 Semafor Nord-Sud -> VERDE
 Semafor Est-Vest -> ROSU
+Semafor Nord-Sud -> VERDE
+Semafor Est-Vest -> ROSU
+Semafor Est-Vest -> VERDE
+Semafor Nord-Sud -> ROSU
+Semafor Nord-Sud -> VERDE
+Semafor Est-Vest -> ROSU
+(!) Buton pietoni apasat.
+=== PORNIRE SIMULARE LIVE ===
+!!! ACCIDENT raportat pe directia Est-Vest !!!
+[*] Politia a deblocat accidentul pe Est-Vest
+=== PORNIRE SIMULARE LIVE ===
+!!! ACCIDENT raportat pe directia Est-Vest !!!
+[*] Politia a deblocat accidentul pe Est-Vest
+!!! ACCIDENT raportat pe directia Nord-Sud !!!
+!!! ACCIDENT raportat pe directia Est-Vest !!!
+[*] Politia a deblocat accidentul pe Nord-Sud
+!!! ACCIDENT raportat pe directia Nord-Sud !!!
+[*] Politia a deblocat accidentul pe Nord-Sud
+[*] Politia a deblocat accidentul pe Est-Vest
+!!! ACCIDENT raportat pe directia Est-Vest !!!
+[*] Politia a deblocat accidentul pe Est-Vest
+=== PORNIRE SIMULARE LIVE ===
+!!! ACCIDENT raportat pe directia Nord-Sud !!!
+!!! ACCIDENT raportat pe directia Est-Vest !!!
+[*] Politia a deblocat accidentul pe Nord-Sud

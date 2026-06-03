@@ -1,0 +1,7 @@
+# Fișiere compilate
+*.out
+*.o
+smartcity
+
+# Foldere ascunse de la VS Code
+.vscode/
